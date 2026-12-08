@@ -1,11 +1,11 @@
 # **Agent Skills**
 
-<img style="width:100%" alt="Knowledge Graph banner logo" src="https://raw.githubusercontent.com/learning-commons-org/.github/refs/heads/main/assets/agent_skills_hero.jpg" />
+<img style="width:100%" alt="Agent Skills banner logo" src="https://raw.githubusercontent.com/learning-commons-org/.github/refs/heads/main/assets/agent_skills_hero.jpg" />
 
 <p align="center">
   <a href="https://learningcommons.org/" target="_blank">Learning Commons</a>
    •
-  <a href="https://platform.learningcommons.org/login?tab=signin" target="_blank">Platform</a>
+  <a href="https://platform.learningcommons.org/" target="_blank">Platform</a>
   •
   <a href="https://docs.learningcommons.org/agent-skills/" target="_blank">Docs</a>
 </p>
