@@ -1,6 +1,6 @@
 # Example Prompts
 
-## Check for Understanding
+## K-12 Check for Understanding
 
 ### Math
 
@@ -12,7 +12,7 @@
 - Create a check for understanding for 7th grade proportional relationships — I want to know whether they understand what the constant of proportionality actually means.
 - I teach Algebra 2 and we're on transformations of functions. I'd like a check for understanding on whether students can predict how a change to the equation moves the graph.
 
-## Fixing Lesson Plans
+## K-12 Fixing Lesson Plans
 
 ### Math
 
@@ -31,7 +31,7 @@
 
 - Look at this American Revolution lesson on the letters between Abigail and John Adams for my 7th graders. Do the questions really get students comparing their two perspectives? Revise it if not (link here: https://achievethecore.org/page/2765)
 
-## Lesson Differentiation
+## K-12 Lesson Differentiation
 
 ### Math
 
@@ -57,7 +57,7 @@
 - Differentiate this 8th grade causes of the American Revolution lesson for students below / at / and above proficiency level (link here: https://www.masshist.org/revolution/teachers/lessons/lesson_concept_2.php)
 - Differentiate this 11th grade Great Migration lesson for students below / at / and above proficiency level. I teach in Illinois (link here: https://www.trumanlibrary.gov/education/lesson-plans/great-migration-lesson-plan)
 
-## Lesson Plan Creation
+## K-12 Lesson Plan Creation
 
 ### Math
 
@@ -88,7 +88,7 @@
 - Create a lesson for 8th grade on the causes of the American Revolution — I want students to evaluate which cause was most significant and back it up with evidence. We're in Texas.
 - Plan a lesson for 11th grade US History on the economic and social impacts of the Great Migration. We're in our early 20th century unit and I want students working with primary sources. I teach in Oklahoma.
 
-## Lesson Prep
+## K-12 Lesson Prep
 
 ### Math
 
