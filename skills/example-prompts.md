@@ -1,5 +1,19 @@
 # Example Prompts
 
+## K-12 Adapting Materials Standards
+
+### ELA
+
+- Can you adapt this 9th grade Gettysburg Address lesson so it fits W.9-10.1? Right now it's close reading and text-dependent questions. I want students writing an argument about the speech, not just answering questions about it. (link here: https://achievethecore.org/page/35/the-gettysburg-address-by-abraham-lincoln)
+
+### Science
+
+- Teaching Open Sci Ed Grade 7 unit 7. I want to change the unit's midpoint assessment (it's in Lesson 8) is built around matter cycling and photosynthesis. Can you rewrite just that assessment so it targets MS-PS1-5, conservation of matter, instead? Leave the rest of the unit untouched. (link here: https://openscied.org/instructional-materials/7-4-matter-cycling-photosynthesis/)
+
+### Social studies
+
+- This lesson has students identify the steps in how the Constitution gets amended. I need to adapt it for my 11th graders to hit D2.Civ.12.9-12, evaluating how effective citizens and institutions have been at addressing a social or political problem. I need the task to require an actual evaluation of whether an amendment worked, not just knowing the steps. (link here: https://www.nps.gov/articles/000/teaching-civics-amending-the-u-s-constitution.htm)
+
 ## K-12 Check for Understanding
 
 ### Math

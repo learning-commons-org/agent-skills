@@ -8,6 +8,7 @@ These skills are one part of Learning Commons AI developer tools for education. 
 
 | Skill | What it does |
 | :---- | :---- |
+| [k12-adapting-materials-standards/](k12-adapting-materials-standards/) | Adapts an existing lesson, worksheet, task, or assessment to a target standard and delivers student pages, teacher materials, and an alignment note. |
 | [k12-check-for-understanding/](k12-check-for-understanding/) | Generates a short, targeted math Check for Understanding (typically 1–3 items) that surfaces what a student currently understands about a specific standard. |
 | [k12-fixing-lesson-plans/](k12-fixing-lesson-plans/) | Audits an existing lesson plan against the standards it cites, ranks its instructional shortcomings by severity, and returns an audit with paste-ready fixes plus a separate, revised lesson. |
 | [k12-lesson-differentiation/](k12-lesson-differentiation/) | Adapts an existing lesson into tiered versions (below / at / above proficiency-level) and for specific student needs, keeping core content consistent across tiers. |
