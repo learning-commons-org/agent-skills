@@ -16,6 +16,7 @@ The skills are developed to be grounded in learning science and leverage Learnin
 
 Current use cases include:
 
+* **Adapting materials standards**: Adapts an existing lesson, worksheet, task, unit, or assessment to a target standard: rebuilds the student work, rubric, exemplar, and checkpoints so they require every part of the standard, and delivers student pages, teacher materials, and an alignment note.
 * **Check for understanding**: Generates a short, targeted math Check for Understanding (typically 1–3 items) that surfaces what a student currently understands about a specific standard.
 * **Fixing lesson plans**: Audits an existing lesson plan against the standards it cites, ranks its instructional shortcomings by severity, and returns an audit with paste-ready fixes plus a separate, revised lesson.
 * **Lesson differentiation**: Adapts an existing lesson into tiered versions (below / at / above proficiency-level) and for specific student needs, keeping core content consistent across tiers.

@@ -10,6 +10,7 @@ Each rubric criterion represents a specific aspect of an LLM-generated classroom
 
 | Path | Description |
 | :---- | :---- |
+| [k12-adapting-materials-standards/rubrics/](k12-adapting-materials-standards/rubrics/) | Rubric for scoring adapting-materials-standards outputs: `k12_adapting_materials_standards.csv` (92 criteria covering whether the rebuilt student work, rubric, and checkpoints require every part of the target standard, and the student pages, teacher materials, and alignment note) |
 | [k12-check-for-understanding/rubrics/](k12-check-for-understanding/rubrics/) | Rubric for scoring check-for-understanding outputs: `math.csv` (35 criteria covering item quality, distractor sourcing, and the teacher guide) |
 | [k12-fixing-lesson-plans/rubrics/](k12-fixing-lesson-plans/rubrics/) | Rubric for scoring fixing-lesson-plans outputs: `k12_fixing_lesson_plans.csv` (50 criteria covering how findings are evidenced and triaged, the quality of the proposed fixes, and the revised lesson) |
 | [k12-lesson-differentiation/rubrics/](k12-lesson-differentiation/rubrics/) | Rubrics for scoring differentiation outputs: `differentiation.csv` (tiered differentiation criteria) and `clarifying_question.csv` (scorer for model clarification behavior) |
